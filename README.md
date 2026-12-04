@@ -108,24 +108,25 @@
 ###
 
 <br>
-<h2 align="center">📊 Contribution Activity</h2>
 
-<p align="center">
-  <img
-    src="./stats-output/contributions.svg"
-    width="95%"
-    alt="GitHub Contribution Activity"
+<h2 align="center">🐍 Contribution Graph</h2>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph-dark.svg"
   />
-</p>
-<h2 align="center">🐍 Contribution Pac-Man</h2>
-
-<p align="center">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph.svg"
+  />
   <img
+    alt="Pac-Man GitHub Contribution Graph"
     src="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph.svg"
-    alt="Pac-Man eating GitHub contributions"
-    width="95%"
+    width="100%"
   />
-</p>
+</picture>
+
 <br>
 <hr style="border: 1px solid #444;"/>
 
