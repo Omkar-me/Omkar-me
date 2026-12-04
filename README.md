@@ -117,6 +117,15 @@
     alt="GitHub Contribution Activity"
   />
 </p>
+<h2 align="center">🐍 Contribution Pac-Man</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph.svg"
+    alt="Pac-Man eating GitHub contributions"
+    width="95%"
+  />
+</p>
 <br>
 <hr style="border: 1px solid #444;"/>
 
