@@ -108,14 +108,14 @@
 ###
 
 <br>
-<hr style="border: 1px solid #444;"/>
+<h2 align="center">📊 Contribution Activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Omkar-me/Omkar-me/output/pacman-contribution-graph.svg">
-  </picture>
+  <img
+    src="./stats-output/contributions.svg"
+    width="95%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
 <br>
 <hr style="border: 1px solid #444;"/>
