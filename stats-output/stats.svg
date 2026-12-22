@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="540" height="350" viewBox="0 0 540 350">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#142b40"/>
+        <stop offset="1" stop-color="#091522"/>
+      </linearGradient>
+    </defs>
+    <style>
+      .title {font:bold 25px Arial;fill:#ffffff}
+      .label {font:16px Arial;fill:#b8c7d9}
+      .value {font:bold 19px Arial;fill:#58d5ff}
+    </style>
+    <rect width="100%" height="100%" rx="18"
+          fill="url(#bg)" stroke="#2c5364" stroke-width="2"/>
+       <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjMTgxNjE2Ij48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTY0IDUuMTAzYy0zMy4zNDcgMC02MC4zODggMjcuMDM1LTYwLjM4OCA2MC4zODggMCAyNi42ODIgMTcuMzAzIDQ5LjMxNyA0MS4yOTcgNTcuMzAzIDMuMDE3LjU2IDQuMTI1LTEuMzEgNC4xMjUtMi45MDUgMC0xLjQ0LS4wNTYtNi4xOTctLjA4Mi0xMS4yNDMtMTYuOCAzLjY1My0yMC4zNDUtNy4xMjUtMjAuMzQ1LTcuMTI1LTIuNzQ3LTYuOTgtNi43MDUtOC44MzYtNi43MDUtOC44MzYtNS40OC0zLjc0OC40MTMtMy42Ny40MTMtMy42NyA2LjA2My40MjUgOS4yNTcgNi4yMjMgOS4yNTcgNi4yMjMgNS4zODYgOS4yMyAxNC4xMjcgNi41NjIgMTcuNTczIDUuMDIuNTQyLTMuOTAzIDIuMTA3LTYuNTY4IDMuODM0LTguMDc2LTEzLjQxMy0xLjUyNS0yNy41MTQtNi43MDQtMjcuNTE0LTI5Ljg0MyAwLTYuNTkzIDIuMzYtMTEuOTggNi4yMjMtMTYuMjEtLjYyOC0xLjUyLTIuNjk1LTcuNjYyLjU4NC0xNS45OCAwIDAgNS4wNy0xLjYyMyAxNi42MSA2LjE5QzUzLjcgMzUgNTguODY3IDM0LjMyNyA2NCAzNC4zMDRjNS4xMy4wMjMgMTAuMy42OTQgMTUuMTI3IDIuMDMzIDExLjUyNi03LjgxMyAxNi41OS02LjE5IDE2LjU5LTYuMTkgMy4yODcgOC4zMTcgMS4yMiAxNC40Ni41OTMgMTUuOTggMy44NzIgNC4yMyA2LjIxNSA5LjYxNyA2LjIxNSAxNi4yMSAwIDIzLjE5NC0xNC4xMjcgMjguMy0yNy41NzQgMjkuNzk2IDIuMTY3IDEuODc0IDQuMDk3IDUuNTUgNC4wOTcgMTEuMTgzIDAgOC4wOC0uMDcgMTQuNTgzLS4wNyAxNi41NzIgMCAxLjYwNyAxLjA4OCAzLjQ5IDQuMTQ4IDIuODk3IDIzLjk4LTcuOTk0IDQxLjI2My0zMC42MjIgNDEuMjYzLTU3LjI5NEMxMjQuMzg4IDMyLjE0IDk3LjM1IDUuMTA0IDY0IDUuMTA0eiIvPjxwYXRoIGQ9Ik0yNi40ODQgOTEuODA2Yy0uMTMzLjMtLjYwNS4zOS0xLjAzNS4xODUtLjQ0LS4xOTYtLjY4NS0uNjA1LS41NDMtLjkwNi4xMy0uMzEuNjAzLS4zOTUgMS4wNC0uMTg4LjQ0LjE5Ny42OS42MS41MzcuOTF6bTIuNDQ2IDIuNzI5Yy0uMjg3LjI2Ny0uODUuMTQzLTEuMjMyLS4yOC0uMzk2LS40Mi0uNDctLjk4My0uMTc3LTEuMjU0LjI5OC0uMjY2Ljg0NC0uMTQgMS4yNC4yOC4zOTQuNDI2LjQ3Mi45ODQuMTcgMS4yNTV6TTMxLjMxMiA5OC4wMTJjLS4zNy4yNTgtLjk3Ni4wMTctMS4zNS0uNTItLjM3LS41MzgtLjM3LTEuMTgzLjAxLTEuNDQuMzczLS4yNTguOTctLjAyNSAxLjM1LjUwNy4zNjguNTQ1LjM2OCAxLjE5LS4wMSAxLjQ1MnptMy4yNjEgMy4zNjFjLS4zMy4zNjUtMS4wMzYuMjY3LTEuNTUyLS4yMy0uNTI3LS40ODctLjY3NC0xLjE4LS4zNDMtMS41NDQuMzM2LS4zNjYgMS4wNDUtLjI2NCAxLjU2NC4yMy41MjcuNDg2LjY4NiAxLjE4LjMzMyAxLjU0M3ptNC41IDEuOTUxYy0uMTQ3LjQ3My0uODI1LjY4OC0xLjUxLjQ4Ni0uNjgzLS4yMDctMS4xMy0uNzYtLjk5LTEuMjM4LjE0LS40NzcuODIzLS43IDEuNTEyLS40ODUuNjgzLjIwNiAxLjEzLjc1Ni45ODggMS4yMzd6bTQuOTQzLjM2MWMuMDE3LjQ5OC0uNTYzLjkxLTEuMjguOTItLjcyMy4wMTctMS4zMDgtLjM4Ny0xLjMxNS0uODc3IDAtLjUwMy41NjgtLjkxIDEuMjktLjkyNC43MTctLjAxMyAxLjMwNi4zODcgMS4zMDYuODh6bTQuNTk4LS43ODJjLjA4Ni40ODUtLjQxMy45ODQtMS4xMjYgMS4xMTctLjcuMTMtMS4zNS0uMTcyLTEuNDQtLjY1My0uMDg2LS40OTguNDIyLS45OTcgMS4xMjItMS4xMjYuNzE0LS4xMjMgMS4zNTQuMTcgMS40NDQuNjYzem0wIDAiLz48L2c+PC9zdmc+" x="28" y="17" width="28" height="28"/>
+   <text x="68" y="45" class="title">GitHub Statistics</text>
+    <text x="510" y="45" text-anchor="end"
+          font-size="13" fill="#58d5ff">OMKAR / PROFILE</text>
+    <path d="M28 65 H512" stroke="#2c5364"/>
+    
+        <circle cx="48" cy="107" r="15" fill="#183a50"/>
+        <text x="48" y="112" text-anchor="middle"
+              font-size="17" fill="#58d5ff">▣</text>
+        <text x="78" y="112" class="label">Public repositories</text>
+        <text x="510" y="112" text-anchor="end"
+              class="value">5</text>
+        
+        <circle cx="48" cy="150" r="15" fill="#183a50"/>
+        <text x="48" y="155" text-anchor="middle"
+              font-size="17" fill="#58d5ff">♙</text>
+        <text x="78" y="155" class="label">Followers</text>
+        <text x="510" y="155" text-anchor="end"
+              class="value">9</text>
+        
+        <circle cx="48" cy="193" r="15" fill="#183a50"/>
+        <text x="48" y="198" text-anchor="middle"
+              font-size="17" fill="#58d5ff">↗</text>
+        <text x="78" y="198" class="label">Following</text>
+        <text x="510" y="198" text-anchor="end"
+              class="value">11</text>
+        
+        <circle cx="48" cy="236" r="15" fill="#183a50"/>
+        <text x="48" y="241" text-anchor="middle"
+              font-size="17" fill="#58d5ff">★</text>
+        <text x="78" y="241" class="label">Stars received</text>
+        <text x="510" y="241" text-anchor="end"
+              class="value">1</text>
+        
+        <circle cx="48" cy="279" r="15" fill="#183a50"/>
+        <text x="48" y="284" text-anchor="middle"
+              font-size="17" fill="#58d5ff">⑂</text>
+        <text x="78" y="284" class="label">Forks received</text>
+        <text x="510" y="284" text-anchor="end"
+              class="value">0</text>
+        
+    <text x="28" y="330" font-size="11" fill="#728da5">
+      github.com/Omkar-me
+    </text>
+    </svg>
